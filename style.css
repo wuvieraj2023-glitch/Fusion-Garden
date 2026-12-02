@@ -110,23 +110,18 @@ footer{padding:24px 20px;text-align:center;color:var(--muted);font-size:.9rem;pa
   .photo-tile{min-height:210px}
 }
 
+/* Final gallery fix: use the repository's own 4-photo sprite.
+   Keep the sprite at 200% so each tile displays one quadrant. */
+.about-photo,
+.photo-tile {
+  background-image: url('./images/gallery-sprite.jpg') !important;
+  background-size: 200% 200% !important;
+  background-repeat: no-repeat !important;
+  background-color: #241b14;
+}
+.photo-chilli { background-position: 0 0 !important; }
+.photo-drumsticks { background-position: 100% 0 !important; }
+.photo-tikka { background-position: 0 100% !important; }
+.photo-vibe { background-position: 100% 100% !important; }
+.about-photo { background-position: 100% 100% !important; }
 
-/* Image fallback: use direct hosted photo URLs instead of the broken sprite file */
-.about-photo,.photo-tile{
-  background-size:cover !important;
-  background-position:center !important;
-  background-repeat:no-repeat !important;
-  background-color:#241b14;
-}
-.photo-chilli{
-  background-image:url('https://photos.tryotter.com/menu-photos/914609d6-7267-467d-bca6-31d24fafd7e8.jpeg') !important;
-}
-.photo-drumsticks{
-  background-image:url('https://www.la-viande-de-jacky.fr/218-product_zoom/pilon-poulet-roti.jpg') !important;
-}
-.photo-tikka{
-  background-image:url('https://static.wixstatic.com/media/6e28fb_57ea7b17375e47aa853a0253b3ccb01a~mv2.png/v1/fill/w_980%2Ch_815%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/6e28fb_57ea7b17375e47aa853a0253b3ccb01a~mv2.png') !important;
-}
-.photo-vibe{
-  background-image:url('https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1436025.jpg') !important;
-}
