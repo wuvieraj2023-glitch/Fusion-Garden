@@ -49,10 +49,12 @@ form .btn{background:#1a0d04;color:var(--paper);border-color:#1a0d04}
 footer{padding:24px 20px;text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:max(24px,env(safe-area-inset-bottom))}
 @media(max-width:760px){.burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);padding:10px 20px 18px;flex-direction:column}nav.show{display:flex}nav a{margin:10px 0}.two{grid-template-columns:1fr}.wrap{padding:56px 18px}}
 @media(prefers-reduced-motion:reduce){.flags{animation:none}html{scroll-behavior:auto}}
-.hero{background:linear-gradient(rgba(22,17,13,.55),rgba(22,17,13,.88)),url(images/vibe.jpg) center/cover}
+.hero{background:radial-gradient(ellipse at 75% 45%,rgba(255,106,26,.20),transparent 42%),linear-gradient(135deg,#16110d 0%,#302016 55%,#16110d 100%)}
 .about{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;max-width:1100px}
 .about img{width:100%;border-radius:12px;border:4px solid var(--sun);transform:rotate(2deg);max-height:560px;object-fit:cover}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .gal img{width:100%;height:280px;object-fit:cover;border-radius:10px}
 .gal img:nth-child(2n){transform:translateY(14px)}
 @media(max-width:760px){.about{grid-template-columns:1fr}.gal img:nth-child(2n){transform:none}}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.photo-tile{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;background:linear-gradient(145deg,#3a281b,#1b1510);border:1px solid #72502d;border-radius:14px;padding:24px;box-shadow:0 8px 24px #0005}.photo-tile span{font-size:3rem}.photo-tile strong{color:var(--sun);font-size:1.1rem}.gallery-note{padding:26px;border:1px solid #72502d;border-radius:14px;background:var(--wood)}.gallery-note p{margin-bottom:0;color:var(--muted)}
