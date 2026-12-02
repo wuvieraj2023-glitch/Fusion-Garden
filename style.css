@@ -107,3 +107,23 @@ footer{padding:24px 20px;text-align:center;color:var(--muted);font-size:.9rem;pa
   .about-photo { min-height: 300px; }
   .photo-tile { min-height: 210px; }
 }
+
+
+/* FINAL FIX: use repository-hosted gallery photos, never third-party hotlinks. */
+.about-photo, .photo-tile {
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+.about-photo, .photo-vibe {
+  background-image: url("images/garden.jpg") !important;
+}
+.photo-chilli {
+  background-image: url("images/chilli.jpg") !important;
+}
+.photo-drumsticks {
+  background-image: url("images/drumsticks.jpg") !important;
+}
+.photo-tikka {
+  background-image: url("images/tikka.jpg") !important;
+}
