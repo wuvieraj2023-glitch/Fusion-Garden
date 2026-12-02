@@ -1,0 +1,43 @@
+name: Repair gallery image assets
+
+on:
+  push:
+    paths:
+      - ".github/workflows/download-gallery-images.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  download-gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Download and validate gallery photos
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p images
+          curl -fL --retry 3 --retry-delay 2 "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=1000&q=85&fit=crop&fm=jpg" -o images/chilli.jpg
+          curl -fL --retry 3 --retry-delay 2 "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=1000&q=85&fit=crop&fm=jpg" -o images/drumsticks.jpg
+          curl -fL --retry 3 --retry-delay 2 "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1000&q=85&fit=crop&fm=jpg" -o images/tikka.jpg
+          curl -fL --retry 3 --retry-delay 2 "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=85&fit=crop&fm=jpg" -o images/garden.jpg
+          for image in images/chilli.jpg images/drumsticks.jpg images/tikka.jpg images/garden.jpg; do
+            test "$(file --brief --mime-type "$image")" = "image/jpeg"
+            test "$(stat -c%s "$image")" -gt 10000
+          done
+
+      - name: Commit self-hosted images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/chilli.jpg images/drumsticks.jpg images/tikka.jpg images/garden.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m "Add self-hosted Fusion Garden gallery photos"
+            git push
+          fi
