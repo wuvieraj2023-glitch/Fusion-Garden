@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusion Garden | Café, grill and momos – open 5 pm to 11 pm</title>
+<meta name="description" content="Fusion Garden: tandoori, momos, burgers, biryani and Indo-Chinese in a lantern-lit garden. Open 5 pm to 11 pm. Call or WhatsApp +91 98726 30071.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">Fusion Garden</a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="flags" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="open" id="openNow">Open 5 pm to 11 pm, every evening</p>
+    <h1>Fusion Garden</h1>
+    <p class="tag">Smoky tandoori, hot momos and Indo-Chinese, served under fairy lights.</p>
+    <div class="cta">
+      <a class="btn" href="#menu">See the menu</a>
+      <a class="btn alt" href="tel:+919872630071">Call to order</a>
+      <a class="btn alt" href="https://wa.me/919872630071" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+<section id="about" class="wrap about">
+  <div>
+    <h2>Seven years of good food, no long waits</h2>
+    <p>Fusion Garden has been feeding the neighbourhood for seven years. The menu is wide, the prices are fair, and the owner and staff know their regulars by name. Orders reach your table quickly, so a study break or a family dinner doesn’t turn into a long wait.</p>
+    <ul class="faves">
+      <li>Chicken wraps</li><li>Noodles and chilli chicken combo</li><li>Pan-fried chicken momos</li><li>Kebabs</li><li>Tandoori chicken</li>
+    </ul>
+    <p class="note">Students and families love the garden seating. Office-goers, drop in after work.</p>
+  </div>
+</section>
+<section id="menu" class="menu">
+  <div class="wrap">
+    <h2>The Food Menu</h2>
+    <div class="chips" id="chips" role="group" aria-label="Filter menu sections"></div>
+    <div class="grid" id="menuGrid"></div>
+  </div>
+</section>
+<section id="gallery" class="wrap">
+  <h2>Pull up a stool</h2>
+  <p class="gallery-note">Our garden and food photos will be added here soon. In the meantime, explore the menu and send us your order on WhatsApp.</p>
+</section>
+<section id="contact" class="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Order, book a table or ask us anything</h2>
+      <p class="big"><a href="tel:+919872630071">+91 98726 30071</a></p>
+      <p>Phone and WhatsApp<br><a href="mailto:fusiongarden@gmail.com">fusiongarden@gmail.com</a></p>
+      <p><strong>Hours:</strong> 5 pm to 11 pm, daily</p>
+      <form id="form" novalidate>
+        <label>Your name<input id="name" required autocomplete="name"></label>
+        <label>I want to<select id="type"><option>Place an order</option><option>Book a table</option><option>Ask a question</option></select></label>
+        <label>Message<textarea id="msg" rows="3" required placeholder="e.g. 2 chicken fried momos and 1 chilli chicken, or a table for 4 at 8 pm"></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+    <div class="map">
+      <iframe title="Map showing Fusion Garden" loading="lazy" src="https://www.google.com/maps?q=Fusion+Garden+cafe&output=embed"></iframe>
+      <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Fusion+Garden+cafe" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 Fusion Garden. Website built as a student project with the owner’s permission.</footer>
+<script src="script.js"></script>
+</body>
+</html>
