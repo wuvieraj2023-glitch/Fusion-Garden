@@ -39,5 +39,6 @@ jobs:
           git add images/chilli.jpg images/drumsticks.jpg images/tikka.jpg images/garden.jpg
           if ! git diff --cached --quiet; then
             git commit -m "Add self-hosted Fusion Garden gallery photos"
+            git pull --rebase origin main
             git push
           fi
